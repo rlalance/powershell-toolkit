@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# PowerShell
+*.ps1xml
+*.psm1.bak
+
+# VS Code
+.vscode/
+
+# Temp / test output
+*.log
+*.tmp
+temp/
+scratch/
