@@ -11,15 +11,16 @@ A personal collection of PowerShell utility scripts for Windows development and 
 
 Clone the repo:
 ```powershell
-git clone https://github.com/youruser/powershell-toolkit "C:\Tools\scripts\powershell-toolkit"
+git clone [https://github.com/youruser/powershell-toolkit](https://github.com/rlalance/powershell-toolkit.git) "C:\Tools\powershell-toolkit"
 ```
 
 Add the relevant version folders to your User PATH:
 ```powershell
 $current = [Environment]::GetEnvironmentVariable("PATH", "User")
-$ps5Path = "C:\Tools\scripts\powershell-toolkit\ps5"
-$ps7Path = "C:\Tools\scripts\powershell-toolkit\ps7"
-[Environment]::SetEnvironmentVariable("PATH", "$current;$ps5Path;$ps7Path", "User")
+$psuniversal = "C:\Tools\powershell-toolkit\universal"
+$ps5 = "C:\Tools\powershell-toolkit\ps5"
+$ps7 = "C:\Tools\powershell-toolkit\ps7"
+[Environment]::SetEnvironmentVariable("PATH", "$current;$ps5;$ps7;$psuniversal", "User")
 ```
 
 ## License
