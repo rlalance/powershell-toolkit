@@ -11,7 +11,7 @@ A personal collection of PowerShell utility scripts for Windows development and 
 
 Clone the repo:
 ```powershell
-git clone [https://github.com/youruser/powershell-toolkit](https://github.com/rlalance/powershell-toolkit.git) "C:\Tools\powershell-toolkit"
+git clone https://github.com/rlalance/powershell-toolkit.git "C:\Tools\powershell-toolkit"
 ```
 
 Add the relevant version folders to your User PATH:
